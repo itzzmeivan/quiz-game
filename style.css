@@ -1,0 +1,228 @@
+
+
+body {
+  font-family: 'Courier New', monospace;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+
+  background: linear-gradient(
+    to bottom,
+    #833AB4 0%,
+    #C13584 30%,
+    #e378dc 65%,
+    #FCB045 100%
+  );
+  background-attachment:fixed;
+  background-size:cover;
+}
+
+
+  #quizParagraph {
+    font-family: 'Montserrat', sans-serif; /* A modern, friendly font */
+    font-size: 16px;
+    color: #333; /* Dark gray text */
+    text-align: center;
+    margin: 40px auto;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 40px;
+    background-color: #fef8ff; /* Very light gray/lavender background */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    opacity: 0; /* Initially hidden */
+    transform: translateY(20px); /* Slightly moved down */
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth animation */
+  }
+
+#quiz-container {
+    background: rgba(255, 255, 255, 0.80);
+    padding: 30px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 650px;
+    min-width: 250px;
+    min-height: 650px;
+    height: 90%;
+    border-radius: 35px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,.2);
+    transition: all .3s ease;
+    animation: fadeIn 0.8s ease;
+    overflow: hidden;
+}
+#quiz-container:hover {
+  background-color: #f8f8ff; /* Very light gray/lavender background */
+  color: white;
+  transform: translateY(-5px); /* Move up slightly */
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+#quiz-container:active {
+background-color: #c9c9c9; /* Even darker blue when clicked */
+transform: translateY(1px); /* Slightly move down when clicked */
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Smaller shadow when clicked */
+}
+#question-container {
+  width: 600px;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  color: #663399; /* A nice purple */
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  animation: pulse 2s infinite ease-in-out; /* Pulse animation */
+  font-size: 37px;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+
+#choices button {
+  display: block;
+  margin: 10px auto; /* Center the buttons */
+  padding: 12px 25px;
+  width: 80%; /* Slightly smaller buttons */
+  border: 2px solid #b19cd9; /* Light purple border */
+  border-radius: 20px;
+  background-color: #f8f0fa; /* Very light purple */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  cursor: pointer;
+  transform: translateY(-5px); /* Move up slightly */
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth transitions */
+}
+
+#choices button:hover {
+  background-color: #e6d8ef; /* Slightly darker purple on hover */
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+  transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+#choice-button:active {
+  transform: scale(0.95); /* Slightly shrink when clicked */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+#result {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#next-button {
+  background: linear-gradient(to right, #B19CD9, #e125d1); /* Soft purple gradient */
+  border: none;
+  color: white;
+  padding: 15px 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 18px;
+  margin: 20px;
+  cursor: pointer;
+  border-radius: 25px; /* Rounded corners */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Nice font */
+}
+
+#next-button:hover {
+  transform: translateY(-5px); /* Move up slightly */
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3); /* Stronger shadow on hover */
+}
+
+#next-button:active {
+  transform: translateY(0); /* Return to original position when clicked */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Smaller shadow when clicked */
+}
+
+#results {
+  margin-top: 30px;
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #663399;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+p {
+  font-size: 1.1em;
+  color: #333;
+}
+
+/* ... (Your existing CSS for buttons, questions, etc.) ... */
+
+#exitButton {
+  background-color: #fca311; /* Orange background */
+  color: #14213d; /* Dark blue text */
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 25px; /* Rounded corners */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+#exitButton:hover {
+  background-color: #e85d04; /* Darker orange on hover */
+  color: white;
+  transform: scale(1.1); /* Slightly scale up on hover */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add a shadow */
+}
+
+#exitButton:active {
+  background-color: #d94e02; /* Even darker orange */
+  transform: translateY(-5px); /* Move up slightly */
+}
+
+#restartButton {
+  background-color: #a8dadc;
+  color: #1d3557;
+  border: none;
+  padding: 15px 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 20px;
+  cursor: pointer;
+  border-radius: 25px; /* Rounded corners */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+#restartButton:hover {
+  background-color: #457b9d; /* Darker blue on hover */
+  color: white;
+  transform: translateY(-5px); /* Move up slightly */
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+#restartButton:active {
+background-color: #1d3557; /* Even darker blue when clicked */
+transform: translateY(1px); /* Slightly move down when clicked */
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Smaller shadow when clicked */
+}
+
+@media (max-width: 468px) {
+  .container {
+    min-height: 100vh;
+    max-width: 100%;
+    border-radius: 0;
+  }
+}
