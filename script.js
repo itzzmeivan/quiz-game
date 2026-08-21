@@ -2,7 +2,7 @@ const questions = [
   {
    question: "1.What does HTML stand for?",
    choices: ["A.Hyper Text Markup Language", "B.Home Tool Markup Language", "C.Hyperlinks and Text Markup Language", "D.None of the above"],
-   answer: "A.Hyper Text Markup Language"
+   correctAnswer: 0,
  },
  {
    question: "2.Which CSS property controls the text size?",
