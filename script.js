@@ -69,7 +69,7 @@ let timer;
 // 🕒 Show question + start timer
 function showQuestion() {
  clearInterval(timer); // stop old timer
- timeLeft = 15;
+ timeLeft = 30;
  timerElement.textContent = `⏱ Time left: ${timeLeft}s`;
 
  const question = questions[currentQuestionIndex];
